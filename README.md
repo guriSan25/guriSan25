@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es">
-  <img src="assets/hero-banner.svg" alt="Grimaldi Solano — Frontend, UX/UI & Full Stack Developer" width="100%" />
+  <img src="assets/hero-banner-v2.svg" alt="Grimaldi Solano — Frontend, UX/UI & Full Stack Developer" width="100%" />
 </a>
 
 <br /><br />
