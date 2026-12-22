@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" width="960" height="112" role="img" aria-label="Construyamos algo sólido juntos — Grimaldi Solano">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#03203D" />
+      <stop offset="50%" stop-color="#072B4F" />
+      <stop offset="100%" stop-color="#03203D" />
+    </linearGradient>
+    <linearGradient id="fbar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EB2F33" />
+      <stop offset="50%" stop-color="#639CC5" />
+      <stop offset="100%" stop-color="#FBF8F1" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="112" rx="18" fill="url(#fbg)" stroke="#639CC5" stroke-opacity="0.32" stroke-width="1.5" />
+  <rect x="340" y="0" width="280" height="3.5" rx="2" fill="url(#fbar)" />
+
+  <text x="480" y="49" text-anchor="middle" fill="#FBF8F1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="-0.4">
+    Construyamos algo con intención y detalle<tspan fill="#EB2F33">.</tspan>
+  </text>
+
+  <text x="480" y="78" text-anchor="middle" fill="#639CC5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">
+    GRIMALDI SOLANO · HEREDIA, COSTA RICA · INFORMÁTICA EMPRESARIAL UCR (2027)
+  </text>
+</svg>

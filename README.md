@@ -1,13 +1,26 @@
 <div align="center">
 
-![Grimaldi Solano](https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:34328A,100:26B9B0&height=230&section=header&text=Grimaldi%20Solano&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollo%20web%20y%20m%C3%B3vil%20%E2%80%A2%20Costa%20Rica&descAlignY=60&descSize=19)
+<a href="https://grimaldi-portfolio-v2-production.up.railway.app/es">
+  <img src="./assets/hero-banner.svg" alt="Grimaldi Solano — Frontend, UX/UI & Full Stack Developer" width="100%" />
+</a>
 
+<br /><br />
 
-**Desarrolladora de software | Informática Empresarial, UCR | Costa Rica**
-
-[![Portafolio](https://img.shields.io/badge/Portafolio-34328A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-grimaldi.pages.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/grimaldisolanot)
-[![Correo](https://img.shields.io/badge/Correo-26B9B0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:solanogrimaldi09@gmail.com)
+<a href="https://grimaldi-portfolio-v2-production.up.railway.app/es">
+  <img src="https://img.shields.io/badge/PORTAFOLIO_EN_VIVO-EB2F33?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio en vivo" />
+</a>
+<a href="https://www.linkedin.com/in/grimaldisolanot/">
+  <img src="https://img.shields.io/badge/LINKEDIN-03203D?style=for-the-badge&logo=linkedin&logoColor=FBF8F1" alt="LinkedIn" />
+</a>
+<a href="https://grimaldi-portfolio-v2-production.up.railway.app/cv/Grimaldi-Solano-CV-ES.pdf">
+  <img src="https://img.shields.io/badge/CV_ESPA%C3%91OL-639CC5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV Español" />
+</a>
+<a href="https://grimaldi-portfolio-v2-production.up.railway.app/cv/Grimaldi-Solano-CV-EN.pdf">
+  <img src="https://img.shields.io/badge/CV_ENGLISH-072B4F?style=for-the-badge&logo=adobeacrobatreader&logoColor=FBF8F1" alt="CV English" />
+</a>
+<a href="mailto:solanogrimaldi09@gmail.com">
+  <img src="https://img.shields.io/badge/CORREO-03203D?style=for-the-badge&logo=gmail&logoColor=EB2F33" alt="Correo" />
+</a>
 
 </div>
 
@@ -15,110 +28,123 @@
 
 ## Sobre mí
 
-Soy desarrolladora de software y estudiante en la etapa final del Bachillerato en Informática Empresarial de la Universidad de Costa Rica. Me interesa crear aplicaciones web y móviles que resuelvan necesidades reales, desde la experiencia de usuario hasta la lógica de negocio y los datos.
+Soy **Grimaldi Solano**, desarrolladora **Frontend & Full Stack** y estudiante de último año del **Bachillerato en Informática Empresarial** en la **Universidad de Costa Rica** (graduación prevista: **marzo 2027**, promedio ponderado **8.11/10**).
 
-Actualmente realizo mi **práctica empresarial en Team STEAM Group** y continúo desarrollando **Zybus**, un producto de nuestra organización [Zystruct](https://github.com/Zystruct).
+Me considero una persona muy creativa, apasionada por aprender cosas nuevas y mantenerme siempre en tendencia en desarrollo y diseño. Antes de escribir código, disfruto investigar el mercado, analizar referentes y cuidar cada detalle en **Figma** y en la **arquitectura** para aportar valor real a todos los proyectos que realizo o en los que participo.
 
-Trabajo con equipos colaborativos y me gusta comprender el problema, organizar una solución clara y cuidar la calidad de lo que construimos.
-
-**Ubicación:** Costa Rica  
-**Enfoque:** desarrollo full stack, aplicaciones web y móviles, integración de APIs
+- **Especialidad:** Frontend moderno, diseño UX/UI, arquitectura modular y aplicaciones web & móviles.
+- **Ubicación:** Heredia, Costa Rica · Disponible para roles remotos (US/internacional) o híbrido/presencial en GAM.
+- **Idiomas:** Español (Nativo) · Inglés (Intermedio Alto B2).
 
 ---
 
-
-
+## Experiencia real en producción & proyectos destacados
 
 <div align="center">
 
-<h2>Dónde construyo y colaboro?</h2>
-
 <table>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://teamsteamcr.com/inicio">
-        <img src="team-steam.png.png" alt="Team STEAM Group" width="240">
+    <td align="center" width="50%" valign="top">
+      <a href="https://www.teamsteamcr.com/">
+        <img src="team-steam.png.png" alt="Team STEAM Group" width="220" />
       </a>
-      <br><br>
-      <strong>Práctica empresarial</strong>
-      <br>
-      Migración y desarrollo de la plataforma web
+      <br /><br />
+      <strong>Team STEAM Group · Práctica Profesional</strong>
+      <br />
+      <sub>Ago 2026 – Nov 2026 · Plataforma Web & CMS Headless en Producción</sub>
+      <br /><br />
+      Lideré desde el levantamiento de requerimientos y el diseño completo en <strong>Figma</strong> hasta la arquitectura inicial y seguimiento del monorepo (<strong>Next.js + TypeScript</strong> y <strong>Strapi v5</strong>), PostgreSQL, Cloudinary, accesibilidad WCAG, Vitest y CI/CD en Railway.
+      <br /><br />
+      <a href="https://www.teamsteamcr.com/"><code>Sitio en vivo ↗</code></a> · <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/team-steam-platform"><code>Caso de estudio ↗</code></a>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="50%" valign="top">
       <a href="https://github.com/Zystruct">
-        <img src="zystruct.png.png" alt="Zystruct" width="240">
+        <img src="zystruct.png.png" alt="Zystruct — Zybus" width="220" />
       </a>
-      <br><br>
-      <strong>Organización y producto propio</strong>
-      <br>
-      Desarrollo continuo de Zybus
+      <br /><br />
+      <strong>Zystruct — Zybus · Cofundadora & Frontend</strong>
+      <br />
+      <sub>2025 – Presente · Ecosistema Web & Móvil (~15 estudiantes, Scrum)</sub>
+      <br /><br />
+      Trabajé desde el inicio en diseño, análisis funcional y arquitectura del ecosistema de transporte (5 superficies), y durante la programación formé parte del <strong>equipo de Frontend principal</strong> en <strong>Vue.js + TypeScript + Pinia</strong> y <strong>React Native + Expo</strong> sobre FastAPI.
+      <br /><br />
+      <a href="https://zybus-frontend-production.up.railway.app/"><code>Demo web ↗</code></a> · <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/zybus"><code>Caso de estudio ↗</code></a>
     </td>
   </tr>
 </table>
 
 </div>
 
-## Tecnologías y herramientas
+### Otros proyectos destacados
 
-| Área | Tecnologías |
-| --- | --- |
-| Frontend y móvil | React, React Native, Vue.js, Angular, HTML, CSS, Tailwind CSS |
-| Backend y APIs | .NET, C#, FastAPI, Python, Spring Boot, Java, Laravel, PHP, Node.js |
-| Bases de datos | PostgreSQL, MySQL, SQL Server |
-| Herramientas | Git, GitHub, Docker, Postman, Expo, Visual Studio Code |
-| Forma de trabajo | Scrum, desarrollo colaborativo e integración de APIs REST |
+- **[SuperLaCentral — Sistema Administrativo ERP (TCU UCR)](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/superlacentral)**  
+  Desarrollo Full Stack con **Angular**, **TypeScript**, **.NET / C#** y **SQL Server** cubriendo autenticación, control de acceso por roles (RBAC), inventario, proveedores, promociones, órdenes y documentación técnica.
+- **[Portafolio Profesional v2 (`grimaldi-portfolio-v2`)](https://github.com/guriSan25/grimaldi-portfolio-v2)**  
+  Arquitectura de **monolito modular** en **Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, API REST interna (`/api/v1`), temas duales, bilingüe ES/EN, teclado mecánico 3D de skills, Lanyard 3D interactivo, cumplimiento Ley 8968/GDPR y pruebas con **Vitest**.
 
 ---
 
-## Otro proyecto destacado
+## Stack técnico
 
-### SuperLaCentral | Sistema administrativo
+### Frontend, UX/UI & Móvil *(foco principal)*
+![TypeScript](https://img.shields.io/badge/TypeScript-03203D?style=flat-square&logo=typescript&logoColor=639CC5)
+![JavaScript](https://img.shields.io/badge/JavaScript-03203D?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Next.js](https://img.shields.io/badge/Next.js-03203D?style=flat-square&logo=nextdotjs&logoColor=FBF8F1)
+![React](https://img.shields.io/badge/React-03203D?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-03203D?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Angular](https://img.shields.io/badge/Angular-03203D?style=flat-square&logo=angular&logoColor=EB2F33)
+![React Native](https://img.shields.io/badge/React_Native-03203D?style=flat-square&logo=react&logoColor=639CC5)
+![Expo](https://img.shields.io/badge/Expo-03203D?style=flat-square&logo=expo&logoColor=FBF8F1)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-03203D?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Figma](https://img.shields.io/badge/Figma-03203D?style=flat-square&logo=figma&logoColor=F24E1E)
+![HTML5](https://img.shields.io/badge/HTML5-03203D?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-03203D?style=flat-square&logo=css3&logoColor=639CC5)
 
-Participé en el desarrollo full stack de un sistema administrativo para un supermercado. Trabajé con Angular y .NET en funcionalidades de gestión, validaciones, operaciones CRUD e integración entre frontend, backend y base de datos.
+### Backend, CMS & Bases de Datos
+![.NET](https://img.shields.io/badge/.NET_/_C%23-072B4F?style=flat-square&logo=dotnet&logoColor=FBF8F1)
+![FastAPI](https://img.shields.io/badge/FastAPI-072B4F?style=flat-square&logo=fastapi&logoColor=009688)
+![Strapi](https://img.shields.io/badge/Strapi_v5-072B4F?style=flat-square&logo=strapi&logoColor=8E75FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-072B4F?style=flat-square&logo=postgresql&logoColor=639CC5)
+![SQL Server](https://img.shields.io/badge/SQL_Server-072B4F?style=flat-square&logo=microsoftsqlserver&logoColor=EB2F33)
+![MySQL](https://img.shields.io/badge/MySQL-072B4F?style=flat-square&logo=mysql&logoColor=FBF8F1)
 
-**Tecnologías:** Angular, .NET, C# y SQL Server.
+### Calidad, DevOps & Flujo de Trabajo
+![Vitest](https://img.shields.io/badge/Vitest-03203D?style=flat-square&logo=vitest&logoColor=729B1B)
+![Docker](https://img.shields.io/badge/Docker-03203D?style=flat-square&logo=docker&logoColor=2496ED)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-03203D?style=flat-square&logo=githubactions&logoColor=639CC5)
+![Railway](https://img.shields.io/badge/Railway-03203D?style=flat-square&logo=railway&logoColor=FBF8F1)
+![Git](https://img.shields.io/badge/Git-03203D?style=flat-square&logo=git&logoColor=EB2F33)
+![Scrum](https://img.shields.io/badge/Scrum-03203D?style=flat-square&logo=scrumalliance&logoColor=639CC5)
 
+---
 
+## Cómo trabajo
 
-## Formación
-
-**Universidad de Costa Rica**  
-Bachillerato en Informática Empresarial | 2022–2027
-
-Mi formación incluye programación, bases de datos, análisis de sistemas, ingeniería de software y gestión de proyectos. Actualmente aplico estos conocimientos en mi práctica empresarial y en el desarrollo continuo de Zybus.
+| Etapa | Enfoque |
+| :--- | :--- |
+| **01 · Investigación & Mercado** | Estudios de mercado, análisis de tendencias y levantamiento de requerimientos reales. |
+| **02 · UX/UI & Figma** | Wireframes, sistemas visuales, contraste WCAG y atención al detalle en cada interacción. |
+| **03 · Frontend & Arquitectura** | Monolito modular, TypeScript estricto, componentes reutilizables y animaciones fluidas. |
+| **04 · Calidad & Producción** | APIs REST, SQL, pruebas automatizadas (`Vitest`), code reviews, Docker y CI/CD. |
 
 ---
 
 <div align="center">
 
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&color=0:10172A,50:34328A,100:26B9B0&height=155&section=header&text=Construyamos%20algo%20juntos&fontSize=34&fontColor=ffffff&fontAlignY=42&desc=Ideas%20%7C%20Colaboraci%C3%B3n%20%7C%20Tecnolog%C3%ADa&descSize=17&descAlignY=68"
-  alt="Construyamos algo juntos"
-/>
-
-<br><br>
-
-Si querés conocer mi trabajo o conversar sobre un proyecto, podés contactarme aquí:
-
-<br><br>
-
-<a href="https://portfolio-grimaldi.pages.dev">
-  <img src="https://img.shields.io/badge/VER_PORTAFOLIO-34328A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portafolio" />
+<a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/contact">
+  <img src="./assets/footer-banner.svg" alt="Construyamos algo con intención y detalle — Grimaldi Solano" width="100%" />
 </a>
-<a href="https://linkedin.com/in/grimaldisolanot">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+
+<br /><br />
+
+<a href="https://grimaldi-portfolio-v2-production.up.railway.app/es">
+  <img src="https://img.shields.io/badge/EXPLORAR_PORTAFOLIO-EB2F33?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar portafolio" />
+</a>
+<a href="https://www.linkedin.com/in/grimaldisolanot/">
+  <img src="https://img.shields.io/badge/CONECTAR_EN_LINKEDIN-03203D?style=for-the-badge&logo=linkedin&logoColor=FBF8F1" alt="Conectar en LinkedIn" />
 </a>
 <a href="mailto:solanogrimaldi09@gmail.com">
-  <img src="https://img.shields.io/badge/ENVIAR_CORREO-168F91?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar correo" />
+  <img src="https://img.shields.io/badge/ESCRIBIR_CORREO-639CC5?style=for-the-badge&logo=gmail&logoColor=white" alt="Escribir correo" />
 </a>
-
-<br><br>
-
-<sub>Grimaldi Solano · Desarrollo de software · Costa Rica</sub>
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:26B9B0,50:34328A,100:10172A&height=95&section=footer"
-  alt=""
-/>
 
 </div>
