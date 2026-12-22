@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es">
-  <img src="./assets/hero-banner.svg" alt="Grimaldi Solano — Frontend, UX/UI & Full Stack Developer" width="100%" />
+  <img src="assets/hero-banner.svg" alt="Grimaldi Solano — Frontend, UX/UI & Full Stack Developer" width="100%" />
 </a>
 
 <br /><br />
@@ -132,7 +132,7 @@ Me considero una persona muy creativa, apasionada por aprender cosas nuevas y ma
 <div align="center">
 
 <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/contact">
-  <img src="./assets/footer-banner.svg" alt="Construyamos algo con intención y detalle — Grimaldi Solano" width="100%" />
+  <img src="assets/footer-banner.svg" alt="Construyamos algo con intención y detalle — Grimaldi Solano" width="100%" />
 </a>
 
 <br /><br />
