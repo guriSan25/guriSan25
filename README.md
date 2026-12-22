@@ -120,12 +120,9 @@ Me considero una persona muy creativa, apasionada por aprender cosas nuevas y ma
 
 ## Cómo trabajo
 
-| Etapa | Enfoque |
-| :--- | :--- |
-| **01 · Investigación & Mercado** | Estudios de mercado, análisis de tendencias y levantamiento de requerimientos reales. |
-| **02 · UX/UI & Figma** | Wireframes, sistemas visuales, contraste WCAG y atención al detalle en cada interacción. |
-| **03 · Frontend & Arquitectura** | Monolito modular, TypeScript estricto, componentes reutilizables y animaciones fluidas. |
-| **04 · Calidad & Producción** | APIs REST, SQL, pruebas automatizadas (`Vitest`), code reviews, Docker y CI/CD. |
+<div align="center">
+  <img src="assets/workflow-flow.svg" alt="Flujo de trabajo animado: Investigación, UX/UI en Figma, Frontend Modular y Producción" width="100%" />
+</div>
 
 ---
 

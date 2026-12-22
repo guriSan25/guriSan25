@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" width="960" height="112" role="img" aria-label="Construyamos algo sólido juntos — Grimaldi Solano">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 120" width="960" height="120" role="img" aria-label="Construyamos algo sólido juntos — Grimaldi Solano">
   <defs>
     <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#03203D" />
@@ -8,18 +8,40 @@
     <linearGradient id="fbar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#EB2F33" />
       <stop offset="50%" stop-color="#639CC5" />
-      <stop offset="100%" stop-color="#FBF8F1" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FBF8F1" stop-opacity="0.45" />
     </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="960" height="120" rx="18" />
+    </clipPath>
+    <style>
+      @keyframes waveShift {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-32px); }
+      }
+      @keyframes starGlow {
+        0%, 100% { opacity: 0.4; transform: scale(0.9); }
+        50% { opacity: 1; transform: scale(1.15); }
+      }
+      .fwave { animation: waveShift 6.5s ease-in-out infinite; }
+      .fstar { transform-box: fill-box; transform-origin: center; animation: starGlow 3.2s ease-in-out infinite; }
+    </style>
   </defs>
 
-  <rect x="0" y="0" width="960" height="112" rx="18" fill="url(#fbg)" stroke="#639CC5" stroke-opacity="0.32" stroke-width="1.5" />
-  <rect x="340" y="0" width="280" height="3.5" rx="2" fill="url(#fbar)" />
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="960" height="120" fill="url(#fbg)" />
+    <path class="fwave" d="M-40 100 Q 160 80 360 98 T 760 94 T 1040 102 L 1040 130 L -40 130 Z" fill="#639CC5" fill-opacity="0.14" />
+    <rect x="1" y="1" width="958" height="118" rx="17" fill="none" stroke="#639CC5" stroke-opacity="0.32" stroke-width="1.5" />
+    <rect x="330" y="0" width="300" height="3.5" rx="2" fill="url(#fbar)" />
 
-  <text x="480" y="49" text-anchor="middle" fill="#FBF8F1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="-0.4">
-    Construyamos algo con intención y detalle<tspan fill="#EB2F33">.</tspan>
-  </text>
+    <path class="fstar" d="M120 48 L122.4 53.6 L128 56 L122.4 58.4 L120 64 L117.6 58.4 L112 56 L117.6 53.6 Z" fill="#EB2F33" />
+    <path class="fstar" d="M840 46 L842 50.8 L846.8 52.8 L842 54.8 L840 59.6 L838 54.8 L833.2 52.8 L838 50.8 Z" fill="#639CC5" />
 
-  <text x="480" y="78" text-anchor="middle" fill="#639CC5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">
-    GRIMALDI SOLANO · HEREDIA, COSTA RICA · INFORMÁTICA EMPRESARIAL UCR (2027)
-  </text>
+    <text x="480" y="50" text-anchor="middle" fill="#FBF8F1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="-0.4">
+      Construyamos algo con intención y detalle<tspan fill="#EB2F33">.</tspan>
+    </text>
+
+    <text x="480" y="79" text-anchor="middle" fill="#639CC5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">
+      GRIMALDI SOLANO · HEREDIA, COSTA RICA · INFORMÁTICA EMPRESARIAL UCR (2027)
+    </text>
+  </g>
 </svg>
