@@ -30,7 +30,7 @@
 
 Soy **Grimaldi Solano**, **Full Stack Developer** y estudiante de último año del **Bachillerato en Informática Empresarial** en la **Universidad de Costa Rica** (graduación prevista: **marzo 2027**, promedio ponderado **8.11/10**).
 
-Integro **inteligencia artificial** y flujos asistidos por agentes dentro de mi ciclo de ingeniería —desde investigación de mercado, prototipado en **Figma** y diseño de arquitectura modular hasta pruebas automatizadas y despliegues en producción— manteniendo siempre rigor técnico, código limpio y criterio de producto.
+Integro **inteligencia artificial** y flujos asistidos por agentes dentro de mi ciclo de ingeniería, desde la investigación de mercado, el prototipado en **Figma** y el diseño de arquitectura modular hasta pruebas automatizadas y despliegues en producción, manteniendo siempre rigor técnico, código limpio y criterio de producto.
 
 - **Perfil:** Full Stack Developer · Web, Móvil, APIs REST, Bases de Datos SQL, UX/UI e Ingeniería Asistida por IA.
 - **Ubicación:** Heredia, Costa Rica · Disponible para roles remotos (US/internacional) o híbrido/presencial en GAM.
