@@ -77,6 +77,8 @@ Me considero una persona muy creativa, apasionada por aprender cosas nuevas y ma
 
 ### Otros proyectos destacados
 
+- **[TENEBRAE — Santuario Digital de Arte Gótico & Claroscuro](https://tenebrae-gallery.up.railway.app/es)** · [Repositorio](https://github.com/guriSan25/tenebrae-archive) · [Caso de estudio](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/tenebrae-gallery)  
+  Galería editorial bilingüe (**ES / EN**) en producción sobre **Railway + PostgreSQL 16**. Construida como **Monolito Modular** de 6 dominios en `camelCase` (**Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, **Zustand**, **Zod**, **Prisma ORM**), API REST `/api/v1` con *circuit-breaker*, lienzo procedural a 60fps (`PenumbraCanvas`), controles UI 100% propios, pase perforado coleccionable (`TEN-*`) y cumplimiento legal estricto (**CC0 1.0** + **Ley 8968 CR / GDPR**).
 - **[SuperLaCentral — Sistema Administrativo ERP (TCU UCR)](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/superlacentral)**  
   Desarrollo Full Stack con **Angular**, **TypeScript**, **.NET / C#** y **SQL Server** cubriendo autenticación, control de acceso por roles (RBAC), inventario, proveedores, promociones, órdenes y documentación técnica.
 - **[Portafolio Profesional v2 (`grimaldi-portfolio-v2`)](https://github.com/guriSan25/grimaldi-portfolio-v2)**  
@@ -104,6 +106,7 @@ Me considero una persona muy creativa, apasionada por aprender cosas nuevas y ma
 ![.NET](https://img.shields.io/badge/.NET_/_C%23-072B4F?style=flat-square&logo=dotnet&logoColor=FBF8F1)
 ![FastAPI](https://img.shields.io/badge/FastAPI-072B4F?style=flat-square&logo=fastapi&logoColor=009688)
 ![Strapi](https://img.shields.io/badge/Strapi_v5-072B4F?style=flat-square&logo=strapi&logoColor=8E75FF)
+![Prisma](https://img.shields.io/badge/Prisma_ORM-072B4F?style=flat-square&logo=prisma&logoColor=FBF8F1)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-072B4F?style=flat-square&logo=postgresql&logoColor=639CC5)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-072B4F?style=flat-square&logo=microsoftsqlserver&logoColor=EB2F33)
 ![MySQL](https://img.shields.io/badge/MySQL-072B4F?style=flat-square&logo=mysql&logoColor=FBF8F1)
