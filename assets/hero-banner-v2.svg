@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 258" width="960" height="258" role="img" aria-label="Grimaldi Solano — Frontend, UX/UI &amp; Full Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 258" width="960" height="258" role="img" aria-label="Grimaldi Solano — Full Stack Developer · AI-Driven Engineering &amp; UX/UI">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#03203D" />
@@ -121,7 +121,7 @@
     <text class="fade-1" x="46" y="136" fill="#FBF8F1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="-1.2">GRIMALDI SOLANO<tspan fill="#EB2F33">.</tspan></text>
 
     <!-- Role & Craft Line -->
-    <text class="fade-2" x="46" y="167" fill="#639CC5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700">Frontend, UX/UI &amp; Full Stack Developer</text>
+    <text class="fade-2" x="46" y="167" fill="#639CC5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700">Full Stack Developer · AI Workflows &amp; UX/UI</text>
 
     <!-- Stack micro-pills positioned directly at y=189 -->
     <g class="fade-3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
@@ -131,14 +131,14 @@
       <rect x="144" y="189" width="76" height="26" rx="13" fill="#0B355E" stroke="#639CC5" stroke-opacity="0.45" />
       <text x="182" y="206" text-anchor="middle" fill="#FBF8F1">Next.js</text>
 
-      <rect x="228" y="189" width="70" height="26" rx="13" fill="#0B355E" stroke="#639CC5" stroke-opacity="0.45" />
-      <text x="263" y="206" text-anchor="middle" fill="#FBF8F1">Vue.js</text>
+      <rect x="228" y="189" width="78" height="26" rx="13" fill="#0B355E" stroke="#639CC5" stroke-opacity="0.45" />
+      <text x="267" y="206" text-anchor="middle" fill="#FBF8F1">.NET / API</text>
 
-      <rect x="306" y="189" width="104" height="26" rx="13" fill="#0B355E" stroke="#639CC5" stroke-opacity="0.45" />
-      <text x="358" y="206" text-anchor="middle" fill="#FBF8F1">React Native</text>
+      <rect x="314" y="189" width="96" height="26" rx="13" fill="#0B355E" stroke="#639CC5" stroke-opacity="0.45" />
+      <text x="362" y="206" text-anchor="middle" fill="#FBF8F1">PostgreSQL</text>
 
-      <rect x="418" y="189" width="66" height="26" rx="13" fill="#EB2F33" fill-opacity="0.22" stroke="#EB2F33" stroke-opacity="0.7" />
-      <text x="451" y="206" text-anchor="middle" fill="#FF9FA1">Figma</text>
+      <rect x="418" y="189" width="104" height="26" rx="13" fill="#EB2F33" fill-opacity="0.22" stroke="#EB2F33" stroke-opacity="0.7" />
+      <text x="470" y="206" text-anchor="middle" fill="#FF9FA1">✦ AI Workflows</text>
     </g>
 
     <!-- RIGHT: Floating Animated Code Window -->
@@ -154,10 +154,10 @@
       <!-- Staggered Animated Code Lines + Blinking Terminal Cursor -->
       <g transform="translate(18, 57)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
         <text class="code-l1" x="0" y="0"><tspan fill="#EB2F33">const</tspan> <tspan fill="#FBF8F1">dev</tspan> <tspan fill="#639CC5">=</tspan> <tspan fill="#FBF8F1">{</tspan></text>
-        <text class="code-l2" x="14" y="22"><tspan fill="#639CC5">focus:</tspan> <tspan fill="#FFF5D9">"Frontend, UX/UI &amp; Arch"</tspan><tspan fill="#639CC5">,</tspan></text>
-        <text class="code-l3" x="14" y="44"><tspan fill="#639CC5">stack:</tspan> <tspan fill="#FFF5D9">["TS", "Next", "Strapi", ".NET"]</tspan><tspan fill="#639CC5">,</tspan></text>
-        <text class="code-l4" x="14" y="66"><tspan fill="#639CC5">craft:</tspan> <tspan fill="#FFF5D9">"Market → Figma → Prod"</tspan><tspan fill="#639CC5">,</tspan></text>
-        <text class="code-l5" x="14" y="88"><tspan fill="#639CC5">mindset:</tspan> <tspan fill="#FFF5D9">"Creative &amp; learning ✦"</tspan></text>
+        <text class="code-l2" x="14" y="22"><tspan fill="#639CC5">role:</tspan> <tspan fill="#FFF5D9">"Full Stack Developer"</tspan><tspan fill="#639CC5">,</tspan></text>
+        <text class="code-l3" x="14" y="44"><tspan fill="#639CC5">stack:</tspan> <tspan fill="#FFF5D9">["TS", "Next", ".NET", "PG"]</tspan><tspan fill="#639CC5">,</tspan></text>
+        <text class="code-l4" x="14" y="66"><tspan fill="#639CC5">ai:</tspan> <tspan fill="#FFF5D9">"AI-Assisted Eng &amp; Agents"</tspan><tspan fill="#639CC5">,</tspan></text>
+        <text class="code-l5" x="14" y="88"><tspan fill="#639CC5">craft:</tspan> <tspan fill="#FFF5D9">"Figma → Code → Prod ✦"</tspan></text>
         <text class="code-l5" x="0" y="110"><tspan fill="#FBF8F1">};</tspan></text>
         <rect class="cursor" x="22" y="99" width="7" height="13" rx="1.5" fill="#EB2F33" />
       </g>

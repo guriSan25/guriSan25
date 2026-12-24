@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es">
-  <img src="assets/hero-banner-v2.svg" alt="Grimaldi Solano — Frontend, UX/UI & Full Stack Developer" width="100%" />
+  <img src="assets/hero-banner-v2.svg" alt="Grimaldi Solano — Full Stack Developer · AI Workflows &amp; UX/UI" width="100%" />
 </a>
 
 <br /><br />
@@ -28,11 +28,11 @@
 
 ## Sobre mí
 
-Soy **Grimaldi Solano**, desarrolladora **Frontend & Full Stack** y estudiante de último año del **Bachillerato en Informática Empresarial** en la **Universidad de Costa Rica** (graduación prevista: **marzo 2027**, promedio ponderado **8.11/10**).
+Soy **Grimaldi Solano**, **Full Stack Developer** y estudiante de último año del **Bachillerato en Informática Empresarial** en la **Universidad de Costa Rica** (graduación prevista: **marzo 2027**, promedio ponderado **8.11/10**).
 
-Me considero una persona muy creativa, apasionada por aprender cosas nuevas y mantenerme siempre en tendencia en desarrollo y diseño. Antes de escribir código, disfruto investigar el mercado, analizar referentes y cuidar cada detalle en **Figma** y en la **arquitectura** para aportar valor real a todos los proyectos que realizo o en los que participo.
+Integro **inteligencia artificial** y flujos asistidos por agentes dentro de mi ciclo de ingeniería —desde investigación de mercado, prototipado en **Figma** y diseño de arquitectura modular hasta pruebas automatizadas y despliegues en producción— manteniendo siempre rigor técnico, código limpio y criterio de producto.
 
-- **Especialidad:** Frontend moderno, diseño UX/UI, arquitectura modular y aplicaciones web & móviles.
+- **Perfil:** Full Stack Developer · Web, Móvil, APIs REST, Bases de Datos SQL, UX/UI e Ingeniería Asistida por IA.
 - **Ubicación:** Heredia, Costa Rica · Disponible para roles remotos (US/internacional) o híbrido/presencial en GAM.
 - **Idiomas:** Español (Nativo) · Inglés (Intermedio Alto B2).
 
@@ -88,7 +88,7 @@ Me considero una persona muy creativa, apasionada por aprender cosas nuevas y ma
 
 ## Stack técnico
 
-### Frontend, UX/UI & Móvil *(foco principal)*
+### Frontend, UX/UI & Móvil
 ![TypeScript](https://img.shields.io/badge/TypeScript-03203D?style=flat-square&logo=typescript&logoColor=639CC5)
 ![JavaScript](https://img.shields.io/badge/JavaScript-03203D?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![Next.js](https://img.shields.io/badge/Next.js-03203D?style=flat-square&logo=nextdotjs&logoColor=FBF8F1)
@@ -111,7 +111,9 @@ Me considero una persona muy creativa, apasionada por aprender cosas nuevas y ma
 ![SQL Server](https://img.shields.io/badge/SQL_Server-072B4F?style=flat-square&logo=microsoftsqlserver&logoColor=EB2F33)
 ![MySQL](https://img.shields.io/badge/MySQL-072B4F?style=flat-square&logo=mysql&logoColor=FBF8F1)
 
-### Calidad, DevOps & Flujo de Trabajo
+### IA, Calidad, DevOps & Flujo de Trabajo
+![AI-Assisted Engineering](https://img.shields.io/badge/AI--Assisted_Engineering-EB2F33?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering_%26_Agents-03203D?style=flat-square&logo=googlegemini&logoColor=EB2F33)
 ![Vitest](https://img.shields.io/badge/Vitest-03203D?style=flat-square&logo=vitest&logoColor=729B1B)
 ![Docker](https://img.shields.io/badge/Docker-03203D?style=flat-square&logo=docker&logoColor=2496ED)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-03203D?style=flat-square&logo=githubactions&logoColor=639CC5)
