@@ -77,6 +77,16 @@ Integro **inteligencia artificial** y flujos asistidos por agentes dentro de mi 
 
 ### Otros proyectos destacados
 
+<div align="center">
+  <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo">
+    <img src="assets/afluo-preview.png" alt="Afluo: Inteligencia de Gastos Personales y Colaborativos" width="88%" />
+  </a>
+</div>
+
+<br />
+
+- **[Afluo: Inteligencia de Gastos Personales y Colaborativos](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo)** · [Caso de estudio](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo) · [Video demo 1080p](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-4.1) · *Repositorio privado (disponible bajo solicitud)*  
+  Monorepo Full Stack en **TypeScript** compuesto por **4 aplicaciones desacopladas** (**React Native + Expo Android**, **Web Pública Next.js 15**, **Backoffice Admin 2FA/RBAC** y **API Fastify v5** de 12 dominios) y **5 paquetes compartidos** sobre **PostgreSQL 16**, **Redis 7** y **Prisma ORM**. Incluye captura de facturas con **Gemini API** y huella **SHA-256**, bóveda privada de comprobantes, metas de ahorro con control de retiros, tableros compartidos en 4 etapas, exportación contable en **Excel (.xlsx)**, **PDF con gráficas** y **SVG**, cobros locales con **ONVO Pay (Costa Rica)** y cumplimiento **Ley N.º 8968 CR / GDPR**.
 - **[TENEBRAE — Santuario Digital de Arte Gótico & Claroscuro](https://tenebrae-gallery.up.railway.app/es)** · [Repositorio](https://github.com/guriSan25/tenebrae-archive) · [Caso de estudio](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/tenebrae-gallery)  
   Galería editorial bilingüe (**ES / EN**) en producción sobre **Railway + PostgreSQL 16**. Construida como **Monolito Modular** de 6 dominios en `camelCase` (**Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, **Zustand**, **Zod**, **Prisma ORM**), API REST `/api/v1` con *circuit-breaker*, lienzo procedural a 60fps (`PenumbraCanvas`), controles UI 100% propios, pase perforado coleccionable (`TEN-*`) y cumplimiento legal estricto (**CC0 1.0** + **Ley 8968 CR / GDPR**).
 - **[SuperLaCentral — Sistema Administrativo ERP (TCU UCR)](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/superlacentral)**  
@@ -105,9 +115,11 @@ Integro **inteligencia artificial** y flujos asistidos por agentes dentro de mi 
 ### Backend, CMS & Bases de Datos
 ![.NET](https://img.shields.io/badge/.NET_/_C%23-072B4F?style=flat-square&logo=dotnet&logoColor=FBF8F1)
 ![FastAPI](https://img.shields.io/badge/FastAPI-072B4F?style=flat-square&logo=fastapi&logoColor=009688)
+![Fastify](https://img.shields.io/badge/Fastify-072B4F?style=flat-square&logo=fastify&logoColor=FBF8F1)
 ![Strapi](https://img.shields.io/badge/Strapi_v5-072B4F?style=flat-square&logo=strapi&logoColor=8E75FF)
 ![Prisma](https://img.shields.io/badge/Prisma_ORM-072B4F?style=flat-square&logo=prisma&logoColor=FBF8F1)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-072B4F?style=flat-square&logo=postgresql&logoColor=639CC5)
+![Redis](https://img.shields.io/badge/Redis-072B4F?style=flat-square&logo=redis&logoColor=EB2F33)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-072B4F?style=flat-square&logo=microsoftsqlserver&logoColor=EB2F33)
 ![MySQL](https://img.shields.io/badge/MySQL-072B4F?style=flat-square&logo=mysql&logoColor=FBF8F1)
 
